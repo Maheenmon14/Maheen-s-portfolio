@@ -167,12 +167,14 @@ header h1 {
     align-items: center;
     justify-content: center;
 
+    /* Dark overlay to improve text readability */
     background:
         linear-gradient(
-            rgba(25, 15, 13, 0.12),
-            rgba(25, 15, 13, 0.28)
+            rgba(22, 14, 11, 0.48),
+            rgba(22, 14, 11, 0.62)
         );
 }
+
 
 
 /* Portrait and introduction layout */
