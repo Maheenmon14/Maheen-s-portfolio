@@ -169,10 +169,10 @@ header h1 {
 
     /* Dark overlay to improve text readability */
     background:
-        linear-gradient(
-            rgba(22, 14, 11, 0.48),
-            rgba(22, 14, 11, 0.62)
-        );
+    linear-gradient(
+        rgba(38, 22, 15, 0.62),
+        rgba(38, 22, 15, 0.76)
+    );
 }
 
 
